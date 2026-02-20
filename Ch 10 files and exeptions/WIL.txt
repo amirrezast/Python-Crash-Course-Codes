@@ -1,0 +1,5 @@
+in python i learn:
+first of all i learn about varibles and assigin them to different thing
+next i learn about list and loops
+next i learn about functions and classes
+and now i'm learning about how to work with files
